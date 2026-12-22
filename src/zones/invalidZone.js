@@ -38,7 +38,7 @@ export default class InvalidZone extends Zone {
 
   /** @override **/
   offset() {
-    return NaN;
+    return Number.NaN;
   }
 
   /** @override **/
