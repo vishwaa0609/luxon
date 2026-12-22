@@ -42,7 +42,13 @@ test("DateTime#toSeconds() returns seconds for valid DateTimes", () => {
 
 test("DateTime#toSeconds() returns NaN for invalid DateTimes", () => {
   const invalid = DateTime.invalid("reason");
-  expect(invalid.toSeconds()).toBe(NaN);
+  expect(invalid.toSeconds()).toBe(Number.NaN);
+});
+
+test("DateTime#toUnixInteger() returns integer seconds for valid DateTimes and NaN for invalid", () => {
+  expect(dt.toUnixInteger()).toBe(Math.floor(dt.toMillis() / 1000));
+  const invalid = DateTime.invalid("reason");
+  expect(invalid.toUnixInteger()).toBe(Number.NaN);
 });
 
 //------
