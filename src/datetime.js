@@ -2111,7 +2111,7 @@ export default class DateTime {
    * @return {number}
    */
   toMillis() {
-    return this.isValid ? this.ts : NaN;
+    return this.isValid ? this.ts : Number.NaN;
   }
 
   /**
@@ -2119,7 +2119,7 @@ export default class DateTime {
    * @return {number}
    */
   toSeconds() {
-    return this.isValid ? this.ts / 1000 : NaN;
+    return this.isValid ? this.ts / 1000 : Number.NaN;
   }
 
   /**
@@ -2127,7 +2127,7 @@ export default class DateTime {
    * @return {number}
    */
   toUnixInteger() {
-    return this.isValid ? Math.floor(this.ts / 1000) : NaN;
+    return this.isValid ? Math.floor(this.ts / 1000) : Number.NaN;
   }
 
   /**
@@ -2171,7 +2171,7 @@ export default class DateTime {
    * @return {Date}
    */
   toJSDate() {
-    return new Date(this.isValid ? this.ts : NaN);
+    return new Date(this.isValid ? this.ts : Number.NaN);
   }
 
   // COMPARE
