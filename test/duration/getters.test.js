@@ -36,12 +36,12 @@ test("Duration#months returns the (1-indexed) months", () => {
 
 test("Duration#days returns the days", () => {
   expect(dur.days).toBe(3);
-  expect(inv.days).toBeFalsy();
+  expect(Number.isNaN(inv.days)).toBe(true);
 });
 
 test("Duration#hours returns the hours", () => {
   expect(dur.hours).toBe(4);
-  expect(inv.hours).toBeFalsy();
+  expect(Number.isNaN(inv.hours)).toBe(true);
 });
 
 test("Duration#hours returns the fractional hours", () => {
@@ -64,12 +64,12 @@ test("Duration#hours returns the fractional hours", () => {
 
 test("Duration#minutes returns the minutes", () => {
   expect(dur.minutes).toBe(5);
-  expect(inv.minutes).toBeFalsy();
+  expect(Number.isNaN(inv.minutes)).toBe(true);
 });
 
 test("Duration#seconds returns the seconds", () => {
   expect(dur.seconds).toBe(6);
-  expect(inv.seconds).toBeFalsy();
+  expect(Number.isNaN(inv.seconds)).toBe(true);
 });
 
 test("Duration#milliseconds returns the milliseconds", () => {
@@ -79,5 +79,5 @@ test("Duration#milliseconds returns the milliseconds", () => {
 
 test("Duration#weeks returns the weeks", () => {
   expect(dur.weeks).toBe(8);
-  expect(inv.weeks).toBeFalsy();
+  expect(Number.isNaN(inv.weeks)).toBe(true);
 });
