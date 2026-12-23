@@ -163,7 +163,7 @@ function removeZeroes(vals) {
 // for magnitudes >= 1e21, so very large durations are left untouched here.)
 function toISONumber(value) {
   const str = `${value}`;
-  return str.includes("e") ? value.toFixed(20).replace(/\.?0+$/, "") : str;
+  return str.includes("e") ? value.toFixed(20).replace(/0+$/, "").replace(/\.$/, "") : str;
 }
 
 /**
