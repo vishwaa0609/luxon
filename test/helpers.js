@@ -84,7 +84,7 @@ exports.cldrMajorVersion = function () {
     if (cldr) {
       const match = cldr.match(/^(\d+)\./);
       if (match) {
-        return parseInt(match[1]);
+        return Number.parseInt(match[1]);
       }
     }
     return null;
