@@ -974,7 +974,7 @@ export default class Duration {
    * @type {number}
    */
   get weeks() {
-    return this.isValid ? this.values.weeks || 0 : NaN;
+    return this.isValid ? this.values.weeks || 0 : Number.NaN;
   }
 
   /**
@@ -982,7 +982,7 @@ export default class Duration {
    * @type {number}
    */
   get days() {
-    return this.isValid ? this.values.days || 0 : NaN;
+    return this.isValid ? this.values.days || 0 : Number.NaN;
   }
 
   /**
@@ -990,7 +990,7 @@ export default class Duration {
    * @type {number}
    */
   get hours() {
-    return this.isValid ? this.values.hours || 0 : NaN;
+    return this.isValid ? this.values.hours || 0 : Number.NaN;
   }
 
   /**
@@ -998,7 +998,7 @@ export default class Duration {
    * @type {number}
    */
   get minutes() {
-    return this.isValid ? this.values.minutes || 0 : NaN;
+    return this.isValid ? this.values.minutes || 0 : Number.NaN;
   }
 
   /**
@@ -1006,7 +1006,7 @@ export default class Duration {
    * @return {number}
    */
   get seconds() {
-    return this.isValid ? this.values.seconds || 0 : NaN;
+    return this.isValid ? this.values.seconds || 0 : Number.NaN;
   }
 
   /**
