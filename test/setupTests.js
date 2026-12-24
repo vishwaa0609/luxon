@@ -12,7 +12,7 @@ expect.extend({
       message: () =>
         pass
           ? `Expected ${String(received)} to be (ignorning weird spaces) ${String(expected)}`
-          : `Expected ${String(received)} to be (ignorning weird spaces) ${String(expected)}`,
+          : `Expected ${String(received)} to not be (ignorning weird spaces) ${String(expected)}`,
     };
   },
 });
